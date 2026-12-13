@@ -3,6 +3,12 @@ Free hosting providers:
 - [Vercel](https://vercel.com/)
 - [Render](https://render.com/)
 
+Source code repositories, version controlled open source code and AI instructions; as well as obsidian-like md data trees with main readme files:
+- [Github](https://github.com/)
+
+Static html, js, css hosting which can be used for custom content, design and layout with manual administration and verification:
+- [NeoCities](https://neocities.org/)
+
 > can cloudflare serve two mcps, one web server, web interface and json flashcard stream from one github repo, in one deployment, with all links, connection types correct, and same python framework sharing common parts and data and users?
 
 **Yes, Cloudflare can serve all of those components from a single GitHub repository and one deployment using a Python Worker.** With [Python Workers](https://cloudflare.com), you can mount multiple ASGI sub-applications inside one unified [FastAPI](https://cloudflare.com) application, sharing the same core Python modules, database bindings, and user authentication layer.
